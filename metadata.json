@@ -1,0 +1,6 @@
+{
+  "name": "DailyOrbit",
+  "description": "A refined task manager and reminder app with real-time sync and smart scheduling insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["firebase", "ai"]
+}
